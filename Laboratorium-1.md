@@ -17,6 +17,10 @@ W pliku turtlecontrol.launch opisane sa cztery parametry majace za zadanie umozl
 - talker.py ktorego zadaniem jest umozliwienie sterowania zolwiem. 
 - turtlesim_node odpowiadajacego za otworzenie okna z zolwiem.
 
+Komunikacja pomiedzy wezlami opisana jest ponizszym grafem 
+
+![](https://github.com/pw-eiti-anro-20l/kuzmich_ostrysz/blob/kuba_ws/rosgraph.svg)
+
 W celu uruchomienia programu nalezy:
 - przejsc do katalogu roboczego uzywajac w terminalu komend **"source /opt/ros/melodic/setup.bash"** i **" cd ~/catkin_ws/"**
 - pobrac repozytorium wywolujac polecenie **wstool update**
