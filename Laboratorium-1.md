@@ -17,7 +17,7 @@ W pliku turtlecontrol.launch opisane sa cztery parametry majace za zadanie umozl
 - talker.py ktorego zadaniem jest umozliwienie sterowania zolwiem. 
 - turtlesim_node odpowiadajacego za otworzenie okna z zolwiem.
 
-Komunikacja pomiedzy wezlami opisana jest ponizszym grafem 
+Komunikacja pomiedzy wezlami opisana jest ponizszym grafem:
 
 ![](https://github.com/pw-eiti-anro-20l/kuzmich_ostrysz/blob/kuba_ws/rosgraph.svg)
 
