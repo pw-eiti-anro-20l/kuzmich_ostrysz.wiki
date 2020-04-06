@@ -16,10 +16,12 @@ Analogicznie w pliku state.urdf napisany zostal program ktorego zadaniem jest wi
 
 W pliku movable.launch napisany zostal program ktorego zadaniem jest pobranie odowiednich parametrow robota  zadanych w pliku  mdh_value.json i uruchomienie trzech wezlow joint_state_publisher, robot_state_publisher i RVIZ ktore komunikuja sie za posrednictwem tematow Jointstate i tf. 
 Schemat komunikacji miedzy wezlami opiiany jest ponizszym grafem:
+
 ![](https://github.com/pw-eiti-anro-20l/kuzmich_ostrysz/blob/kuba_ws/movable.svg)
 
 Analogicznie w pliku state.launch napisany zostal program ktorego zadaniem jest pobranie odpowiednich parametrow i uruchomienie dwoch wezlow robot_state_publisher i RVIZ ktore kounikuja sie za posrednictwem tematu tf.
 Schemat komunikacji miedzy wezlami opisany jest ponizszym grafem:
+
 ![](https://github.com/pw-eiti-anro-20l/kuzmich_ostrysz/blob/kuba_ws/state.svg)
 
 W pliku mdh_value.json znajduja sie parametry robota w notacji DH.
