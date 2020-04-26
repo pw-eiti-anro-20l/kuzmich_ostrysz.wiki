@@ -28,7 +28,7 @@ W pliku all.launch napisany zostal program ktorego zadaniem jest pobranie odowie
 
 W celu uruchomienia programu nalezy:
 
--przejsc do katalogu roboczego uzywajac w terminalu komend **"source /opt/ros/melodic/setup.bash"** i **" cd ~/catkin_ws/"**
+- przejsc do katalogu roboczego uzywajac w terminalu komend **"source /opt/ros/melodic/setup.bash"** i **" cd ~/catkin_ws/"**
 -pobrac repozytorium wywolujac polecenie **"wstool update"**
 -w katalogu roboczym uzyc komend **"source sevel/setup.bash"** i **"roscd simple_kinematic"**
 -uruchomic plik all.launch poleceniem **"roslaunch simple_kinematic all.launch model:=urdf/movable.urdf."**
