@@ -2,13 +2,13 @@ W katalogu roboczym zostal utworzony nowy pakiet o nazwie simple_kinematic ktory
 
 W pliku KDL_DKIN.py zostal napisany program rozwiazujacy kinematyke prosta z uzyciem KDL.
 W pliku tym zostaly napisane dwie funkcje: 
-correct_Position - ktorej zadaniem jest porownanie pozycji koncowki manipulatora z wartosciami ograniczen zawartymi w pliku borders.json.
-simple_kinematics - ktora na poczatku sprawdza poprawnosc polozenia za pomoca wyzej opisanej funkcji, nastepnie pobiera parametry w notacji DH z pliku mdh_value.json, oblicza za pomoca biblioteki PyKDL pozycje i orientacje koncowki manipulatora, opisuje kolor i publikuje te informacje.
+- correct_Position - ktorej zadaniem jest porownanie pozycji koncowki manipulatora z wartosciami ograniczen zawartymi w pliku borders.json.
+- simple_kinematics - ktora na poczatku sprawdza poprawnosc polozenia za pomoca wyzej opisanej funkcji, nastepnie pobiera parametry w notacji DH z pliku mdh_value.json, oblicza za pomoca biblioteki PyKDL pozycje i orientacje koncowki manipulatora, opisuje kolor i publikuje te informacje.
 
 W pliku NONKDL_DKIN.py zostal napisany program rozwiazujacy kinematyke prosta bez uzycia KDL.
 Jak w pliku powyzej zostaly okreslone dwie funkcje:
-correctPosition - ktorej zadaniem jest porownanie pozycji koncowki manipulatora z wartosciami ograniczen zawartymi w pliku borders.json.
-simple_kinematics - ktora na poczatku sprawdza poprawnosc polozenia za pomoca wyzej opisanej funkcji, nastepnie pobiera parametry w notacji DH z pliku mdh_value.json zapisuje macierze rotacji i translacji dla poszczegolnych stawow. Nastepnie wyznacza polozenie koncowki manipulatora poprzez wymnozenie powyzszych macierzy, opisuje kolor  i publikuje te informacje.
+- correctPosition - ktorej zadaniem jest porownanie pozycji koncowki manipulatora z wartosciami ograniczen zawartymi w pliku borders.json.
+- simple_kinematics - ktora na poczatku sprawdza poprawnosc polozenia za pomoca wyzej opisanej funkcji, nastepnie pobiera parametry w notacji DH z pliku mdh_value.json zapisuje macierze rotacji i translacji dla poszczegolnych stawow. Nastepnie wyznacza polozenie koncowki manipulatora poprzez wymnozenie powyzszych macierzy, opisuje kolor  i publikuje te informacje.
 
 W pliku borders.json - znajduja sie dane ograniczenia zakresu ruchu manipulatora.
 
