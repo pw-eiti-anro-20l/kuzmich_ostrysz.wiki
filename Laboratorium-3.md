@@ -32,4 +32,5 @@ W celu uruchomienia programu nalezy:
 - pobrac repozytorium wywolujac polecenie **"wstool update"**
 - w katalogu roboczym uzyc komend **"source sevel/setup.bash"** i **"roscd simple_kinematic"**
 - uruchomic plik all.launch poleceniem **"roslaunch simple_kinematic all.launch model:=urdf/movable.urdf."**
-
+- w programie RViz przejść do menu File i wybrać opcję **Open Config**
+- wybrac plik **config.rviz**
