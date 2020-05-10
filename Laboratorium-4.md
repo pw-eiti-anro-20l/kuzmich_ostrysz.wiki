@@ -16,11 +16,10 @@ Schemat komunikacji miedzy wezlami opisany jest ponizszym grafem:
 
 W pliku oint.py zostal napisany program ktory generuje, poprzez interpolację, pozycje pewnego układu w przestrzeni operacyjnej, w pliku zostalo napisanych piec funkcji:
 - handleInterpolation(data) - funkcja na poczatku sprawdza czy czas potrzebny na wykonanie ruchu jest poprawny, nastepnie zapisuje dane o ukladzie i przelicza interpolacje. 
-
--interpolation(start, last, time, current_time, style) - funkcja sprawdzajaca rodzaj interpolacji
--simpleInterpolation(start, last, time, current_time) - funkcja przeliczajaca prosta interpolacje
--complexInterpolation(start, last, time, current_time) - funkcja obliczajaca interpolcje zlozona
--transformationPublisher() - funkcja inicjuje wezly,a nastepnie publikuje informacje.
+- interpolation(start, last, time, current_time, style) - funkcja sprawdzajaca rodzaj interpolacji
+- simpleInterpolation(start, last, time, current_time) - funkcja przeliczajaca prosta interpolacje
+- complexInterpolation(start, last, time, current_time) - funkcja obliczajaca interpolcje zlozona
+- transformationPublisher() - funkcja inicjuje wezly,a nastepnie publikuje informacje.
 
 W pliku ocmd.py zostal napisany program ktory ma za zadanie obsluge zdalnie wywolywanej procedury z zadanymi polozeniami, obrotem ukadu i czasem trwania ruchu. 
 
