@@ -36,4 +36,4 @@ W celu uruchomienia programu nalezy:
 uruchomic plik jint.launch lub oint.launch poleceniem **"roslaunch Interpolation jint.launch"** lub **"roslaunch Interpolation oint.launch"**
 - w programie RViz przejść do menu File i wybrać opcję Open Config
 wybrac plik poseconfig.rviz lub robotconfig.rviz
-- w nowej konsoli uruchomic plik jcmd.py lub ocmd.py z zadanymi parametrami ruchu poleceniem **"rosrun Interpolation jcmd.py j1 j2 j3 time i"** lub **"rosrun Interpolation ocmd.py x y z qx qy qz time style"**.
+- w nowej konsoli uruchomic plik jcmd.py lub ocmd.py z zadanymi parametrami ruchu poleceniem **"rosrun Interpolation jcmd.py j1 j2 j3 time i"** lub **"rosrun Interpolation ocmd.py x y z qx qy qz time style"** do wybrania typu interpolacji nalezy w pole "i" lub "style" wpisac **"complex"** dla interpolacji zlozonej lub **"sipmle"** dla interpolacji prostej.
